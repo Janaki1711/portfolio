@@ -24,7 +24,7 @@ const path = require('path');
         const page = await browser.newPage();
         
         // Get the absolute path to the HTML file
-        const filePath = path.resolve('portfolio.html');
+        const filePath = path.resolve('index.html');
         const fileUrl = `file:///${filePath.replace(/\\/g, '/')}`;
         
         console.log(`Loading page: ${fileUrl}`);
