@@ -1172,6 +1172,10 @@
             flex-direction: column
         }
 
+        .pgrid>.pcard:last-child:nth-child(odd) {
+            grid-column: 1 / -1
+        }
+
         .pcard.hiding {
             opacity: 0 !important;
             transform: scale(.96) !important
@@ -2190,7 +2194,7 @@
                             UAV podiums</span></div>
                     <div class="stat"><b class="grad-text"><span class="count" data-to="65">0</span></b><span>Teams
                             competed against at ADDC</span></div>
-                    <div class="stat"><b class="grad-text"><span class="count" data-to="4">0</span>+</b><span>Projects
+                    <div class="stat"><b class="grad-text"><span class="count" data-to="3">0</span></b><span>Projects
                             built end-to-end</span></div>
                     <div class="stat"><b class="grad-text"><span class="count" data-to="2">0</span></b><span>Hackathon
                             awards</span></div>
@@ -2377,25 +2381,6 @@
                                 class="chip">TensorFlow</span><span class="chip">Flask</span><span
                                 class="chip">React</span><span class="chip">Dlib</span></div>
                     </article>
-
-                    <article class="card spot pcard reveal" data-cat="hw" style="--d:.12s">
-                        <div class="ptop">
-                            <div class="pic">🖱️</div><span class="ptype">Assistive Tech</span>
-                        </div>
-                        <h3>Mouse Master</h3>
-                        <div class="psub">Portable smart assistive controller</div>
-                        <p class="pdesc">A compact, plug-and-play assistive mouse in a 2×2×2 inch enclosure — a
-                            joystick, tactile buttons and a rotary encoder replace a traditional mouse, designed for
-                            accessibility and portability.</p>
-                        <ul class="checks">
-                            <li>Complete 3D CAD model &amp; circuit design</li>
-                            <li>3+ hours battery life on a budget under ₹4,000</li>
-                            <li>Working hardware prototype built in agile sprints</li>
-                        </ul>
-                        <div class="chips"><span class="chip">Microcontroller</span><span class="chip">C++</span><span
-                                class="chip">CAD</span><span class="chip">Hardware Design</span><span class="chip">3D
-                                Modelling</span></div>
-                    </article>
                 </div>
             </div>
         </section>
@@ -2526,46 +2511,39 @@
                     <div class="tl-track"></div>
                     <div class="tl-fill" id="tlFill"></div>
                     <div class="tl-item reveal left"><span class="tl-dot"></span>
-                        <div class="card tl-card"><span class="tl-date">2024 · Semester 1</span>
-                            <h4>Mouse Master</h4>
-                            <p>Built a portable assistive mouse controller — learned product design, CAD and agile
-                                sprints.</p>
-                        </div>
-                    </div>
-                    <div class="tl-item reveal right"><span class="tl-dot"></span>
                         <div class="card tl-card"><span class="tl-date">2024 · Semester 2</span>
                             <h4>Online Exam Proctoring Analyser</h4>
                             <p>ML/CV benchmarking system for exam integrity. Won 2nd place at a hackathon.</p>
                         </div>
                     </div>
-                    <div class="tl-item reveal left"><span class="tl-dot"></span>
+                    <div class="tl-item reveal right"><span class="tl-dot"></span>
                         <div class="card tl-card"><span class="tl-date">2025</span>
                             <h4>SAEINDIA Aerothon 2025 — 🥇 AIR 1</h4>
                             <p>Avionics &amp; ML team. Built the CV pipeline for autonomous UAV target detection.</p>
                         </div>
                     </div>
-                    <div class="tl-item reveal right"><span class="tl-dot"></span>
+                    <div class="tl-item reveal left"><span class="tl-dot"></span>
                         <div class="card tl-card"><span class="tl-date">2025 · Semester 3</span>
                             <h4>Smart Guardian</h4>
                             <p>IoT motorcycle safety system with YOLOv8, Pixhawk and cloud telematics. 2nd at a
                                 hackathon.</p>
                         </div>
                     </div>
-                    <div class="tl-item reveal left"><span class="tl-dot"></span>
+                    <div class="tl-item reveal right"><span class="tl-dot"></span>
                         <div class="card tl-card"><span class="tl-date">2025 – 2026</span>
                             <h4>ADDC 2026 — 🥈 AIR 2 &amp; Best Presentation</h4>
                             <p>Fully autonomous UAV: GPS navigation, QR decoding, payload delivery and RTL. Ranked 2 of
                                 65 teams.</p>
                         </div>
                     </div>
-                    <div class="tl-item reveal right"><span class="tl-dot"></span>
+                    <div class="tl-item reveal left"><span class="tl-dot"></span>
                         <div class="card tl-card"><span class="tl-date">2026 · Semester 4</span>
                             <h4>Vaani.AI</h4>
                             <p>AI healthcare scribe with multilingual speech-to-text, LLM entity extraction and a
                                 full-stack web app.</p>
                         </div>
                     </div>
-                    <div class="tl-item reveal left"><span class="tl-dot"></span>
+                    <div class="tl-item reveal right"><span class="tl-dot"></span>
                         <div class="card tl-card"><span class="tl-date">Dec 2026</span>
                             <h4>AWS Cloud Practitioner Essentials</h4>
                             <p>Completed the AWS-authorised course on Coursera — cloud fundamentals to pair with edge AI.
